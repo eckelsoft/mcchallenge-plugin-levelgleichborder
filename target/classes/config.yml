@@ -1,9 +1,0 @@
-progress:
-  level: 0
-  seconds: 0
-  isRunning: false
-settings:
-  showTimer: true
-locations:
-  overworld: null
-  nether: null
